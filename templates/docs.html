@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentation - Plant Disease Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">🌱 Plant Disease Detection</div>
+            <div class="nav-links">
+                <a href="/" class="nav-link">Home</a>
+                <a href="/docs" class="nav-link active">Docs</a>
+            </div>
+            <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle dark mode">
+                <svg class="dark-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+                <svg class="light-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <div class="container docs-container">
+        <div class="docs-header">
+            <h1>📚 Project Documentation</h1>
+            <p class="docs-subtitle">Learn about how Plant Disease Detection works</p>
+        </div>
+
+        <section class="docs-section">
+            <h2>🎯 Project Overview</h2>
+            <p>
+                Plant Disease Detection is an innovative machine learning project that harnesses the power of 
+                Convolutional Neural Networks (CNN) and deep learning techniques to identify and classify diseases 
+                in plants. The primary objective is to offer farmers and agricultural experts a valuable tool for 
+                swift plant health diagnosis, facilitating timely intervention and minimizing the risk of crop loss.
+            </p>
+        </section>
+
+        <section class="docs-section">
+            <h2>🔧 How It Works</h2>
+            <div class="workflow-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Image Upload</h3>
+                        <p>Users upload an image of a plant leaf in JPG format. The system accepts the image through a user-friendly interface.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Image Preprocessing</h3>
+                        <p>The uploaded image is processed using OpenCV. It's decoded from bytes and resized to 256x256 pixels to match the model's input requirements.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Model Prediction</h3>
+                        <p>The preprocessed image is fed into a trained CNN model built with TensorFlow/Keras. The model analyzes the image features and generates predictions.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Result Display</h3>
+                        <p>The system identifies the plant type and disease (if any), displaying the results with confidence scores in an easy-to-understand format.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="docs-section">
+            <h2>🤖 Machine Learning Model</h2>
+            <div class="model-info">
+                <div class="info-card">
+                    <h3>Architecture</h3>
+                    <p>Convolutional Neural Network (CNN)</p>
+                </div>
+                <div class="info-card">
+                    <h3>Framework</h3>
+                    <p>TensorFlow & Keras</p>
+                </div>
+                <div class="info-card">
+                    <h3>Input Size</h3>
+                    <p>256 x 256 pixels</p>
+                </div>
+                <div class="info-card">
+                    <h3>Classes</h3>
+                    <p>3 Disease Categories</p>
+                </div>
+            </div>
+            <div class="classes-list">
+                <h3>Supported Disease Categories:</h3>
+                <ul>
+                    <li><strong>Tomato-Bacterial_spot</strong>: Identifies bacterial spot disease in tomato plants</li>
+                    <li><strong>Potato-Barly blight</strong>: Detects early blight disease in potato plants</li>
+                    <li><strong>Corn-Common_rust</strong>: Recognizes common rust disease in corn plants</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="docs-section">
+            <h2>💻 Technology Stack</h2>
+            <div class="tech-stack">
+                <div class="tech-item">
+                    <strong>Frontend:</strong> HTML5, CSS3, JavaScript
+                </div>
+                <div class="tech-item">
+                    <strong>Backend:</strong> Flask (Python)
+                </div>
+                <div class="tech-item">
+                    <strong>Machine Learning:</strong> TensorFlow, Keras, OpenCV
+                </div>
+                <div class="tech-item">
+                    <strong>Image Processing:</strong> OpenCV, NumPy
+                </div>
+            </div>
+        </section>
+
+        <section class="docs-section">
+            <h2>👥 Team</h2>
+            <div class="team-section">
+                <div class="team-member">
+                    <div class="member-avatar">👤</div>
+                    <div class="member-info">
+                        <h3>Shwetly</h3>
+                        <p>Project Lead & Developer</p>
+                    </div>
+                </div>
+                <!-- Placeholder for additional team members -->
+                <div class="team-placeholder">
+                    <p>More team members will be added soon...</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="docs-section">
+            <h2>📖 Usage Instructions</h2>
+            <ol class="instructions-list">
+                <li>Navigate to the Home page</li>
+                <li>Click on the upload area or drag and drop an image</li>
+                <li>Select a JPG image of a plant leaf</li>
+                <li>Review the preview of your uploaded image</li>
+                <li>Click the "Predict Disease" button</li>
+                <li>View the prediction results with confidence scores</li>
+            </ol>
+        </section>
+
+        <div class="footer">
+            <p>Developed by Shwetly & Team</p>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
+
